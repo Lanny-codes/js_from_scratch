@@ -1,3 +1,9 @@
+//Mutable variable
 let count = 5
 
 console.log(count)
+
+//Immutable variable
+const counter = 50
+
+console.log(counter)
