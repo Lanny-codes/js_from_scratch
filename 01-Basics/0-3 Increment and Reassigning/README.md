@@ -41,5 +41,5 @@ count = count + 2
 console.log(count)
 ```
 
-Look here, we gave count a value of 5 right and then we reassigned it another value that is count+2 in this case 5 + 2 which equates to 7
+Look here, we gave count a value of 5, right? Then we reassigned it another value, that is `count+2,`, in this case `5 + 2`, which equates to 7
 
