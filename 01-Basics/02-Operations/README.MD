@@ -29,6 +29,7 @@ console.log(count)
 ```Javascript
 let count = 5 * 10
 console.log(count)
+```
 
 ## NB
 You can also use different variables with values in these operations. For instance
