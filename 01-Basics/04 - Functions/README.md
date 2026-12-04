@@ -20,7 +20,7 @@ You can just call the function you wrap it in and viola you're done.
 
 #### Example
 ```javascript
-function countdown (){
+function countdown() {
 console.log(1)
 console.log(2)
 console.log(3)
