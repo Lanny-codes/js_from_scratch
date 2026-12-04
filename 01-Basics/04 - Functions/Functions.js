@@ -8,5 +8,10 @@ function countNumbers() {
 countNumbers()
 countNumbers()
 
+//Exercise
+//Create a function that adds and prints out the sum of the total class hours
 
+let english = 10
+let french = 20
+let physics = 18
 
